@@ -9,7 +9,8 @@
     "dev:api": "pnpm --filter api start:dev",
     "dev:web": "pnpm --filter web dev",
     "build": "pnpm -r build",
-    "lint": "pnpm -r run lint"
+    "lint": "pnpm -r run lint",
+    "studio": "pnpm --filter @repo/database exec prisma studio"
   },
   "keywords": [],
   "author": "",

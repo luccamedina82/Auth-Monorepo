@@ -32,3 +32,8 @@ pnpm-debug.log*
 # Sistemas Operativos
 .DS_Store
 Thumbs.db
+
+# Keep environment variables out of version control
+.env
+
+/generated/prisma
